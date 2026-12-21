@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081c1c">
+<title>Sources &amp; credits · Islamic Civilizations</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:dark;--ink:#081c1c;--paper:#fbf4df;--gold:#eec880;--muted:#b5cbc2;--hair:#eec8803b;--sans:'DM Sans',system-ui,sans-serif;--serif:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}
+html{background:var(--ink);scroll-padding-top:1.5rem}
+body{margin:0;background:radial-gradient(ellipse 800px 580px at 78% 0%,#123735,transparent),var(--ink);color:var(--paper);font:400 1rem/1.62 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration-color:#eec88066;text-underline-offset:.21em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:white;text-decoration-color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:2px}
+::selection{color:var(--ink);background:var(--gold)}
+.wrap{max-width:77rem;width:89%;margin-inline:auto}
+.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:1em;border-bottom:1px solid var(--hair);padding-block:1.1rem;flex-wrap:wrap}
+.bar a,footer a,.index a{text-decoration:none}
+.back,footer{font-size:.9rem;font-weight:500}
+.back{display:flex;align-items:center;gap:.8em}
+.back svg{width:1.2rem}
+.langs{display:flex;gap:.3rem}
+.langs a{font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--muted);display:grid;place-items:center;min-height:2.45rem;min-width:2.45rem;border-radius:50%;border:1px solid transparent}
+.langs a:hover{border-color:var(--hair);color:var(--paper)}
+.langs a[aria-current]{color:var(--ink);background:var(--gold)}
+.hero{position:relative;padding-block:clamp(3rem,7vw,6.9rem);isolation:isolate;border-bottom:1px solid var(--hair)}
+.ornament{width:clamp(11rem,24vw,18rem);position:absolute;right:2.2%;top:50%;transform:translateY(-50%);aspect-ratio:1;border:1px solid var(--hair);border-radius:50%;display:grid;place-items:center;z-index:-1}
+.ornament:before,.ornament:after{content:'';position:absolute;inset:15%;border:1px solid var(--hair);transform:rotate(45deg)}
+.ornament:after{transform:none}
+.seal{width:74%;opacity:.8}
+.eyebrow,.index strong,.folio{display:block;text-transform:uppercase;font:600 .74rem/1.6 var(--sans);letter-spacing:.17em;color:var(--gold)}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{text-wrap:balance}
+h1{font:500 clamp(3.25rem,6.5vw,5.9rem)/1 var(--serif);letter-spacing:-.035em;margin:.25em 0;max-width:75%}
+.lead{font:400 clamp(1.29rem,2vw,1.62rem)/1.4 'EB Garamond',Georgia,serif;max-width:min(35em,68%);color:#dce5d7}
+.by{margin-top:1.5rem;font-size:.89rem;color:var(--muted)}
+.body{display:grid;grid-template-columns:13.2rem minmax(0,1fr);gap:clamp(2rem,5.7vw,5rem);align-items:start;padding-block:3.7rem}
+.index{position:sticky;top:2rem;display:flex;flex-direction:column;gap:.35rem}
+.index strong{margin-bottom:.85rem}
+.index a{color:var(--muted);display:flex;align-items:baseline;gap:1.15em;padding:.45rem 0;font-size:.92rem}
+.index a span{font-size:.77rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.index a:hover,.index a[aria-current]{color:var(--paper)}
+.index a[aria-current] span{text-decoration:underline;text-underline-offset:.45em}
+section+section{margin-top:3.6rem;padding-top:3.6rem;border-top:1px solid var(--hair)}
+h2{font:500 clamp(2.5rem,4.2vw,3.65rem)/1.07 var(--serif);letter-spacing:-.025em;margin:.15em 0 .4em}
+h3{font:600 1.66rem/1.13 var(--serif);color:var(--paper);margin-bottom:.28em}
+section>p{max-width:71ch;color:#dce5dc}
+p+p{margin-top:1em}
+section>h3{margin-top:1.27em}
+ul{padding:0;list-style:none}
+li+li{margin-top:.48em}
+.entry{margin-top:1.4rem;border-top:1px solid #c6e3cc20;padding-top:1.4rem;display:grid;grid-template-columns:32% 1fr;gap:2.1rem}
+.entry p,.entry li,.entry span,.refs,.voices{font-size:.94rem;color:var(--muted);overflow-wrap:anywhere}
+.entry header span{display:block;line-height:1.42}
+.entry ul,.entry header{min-width:0}
+.entry li{line-height:1.5}
+.entry li span{font-size:.86rem}
+.refs{display:flex;gap:.45rem 1.3rem;flex-wrap:wrap;margin-top:.7rem}
+.refs li{margin:0}
+.voices li{border-bottom:1px solid #c6e3cc20;padding:.93rem 0;margin:0;display:grid;grid-template-columns:6rem 1fr;gap:1rem}
+.voices strong{color:var(--paper);font-weight:600}
+footer{border-bottom:0;border-top:1px solid var(--hair);padding-block:2rem;color:var(--muted)}
+@media(max-width:900px){
+ .body{display:block;padding-top:1.7rem}
+ .index{position:static;flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:.1rem 1.3rem;padding-bottom:1.7rem;margin-bottom:2.35rem;border-bottom:1px solid var(--hair)}
+ .index strong{flex-basis:100%;margin-bottom:.4rem}.index a{gap:.6rem}
+ .entry{grid-template-columns:36% 1fr;gap:1.25rem}
+}
+@media(max-width:650px){
+ .wrap{width:89%}.lead,h1{max-width:100%}.ornament{opacity:.13;right:0;top:32%}
+ .bar{gap:.85em}.langs{gap:.12rem}.langs a{min-width:2.4rem;min-height:2.4rem}
+ .entry{display:block}.entry header{margin-bottom:.8rem}.entry ul{padding-left:.9rem;border-left:1px solid var(--hair)}
+ .voices li{display:block}.voices strong{display:block;margin-bottom:.28em}
+ section+section{margin-top:2.8rem;padding-top:2.8rem}
+}
+@media print{
+ :root{color-scheme:light;--ink:white;--gold:#583d06;--paper:black;--muted:#222;--hair:#9a9a9a}
+ body{background:white}section>p,.lead{color:black}
+ .bar,.index,.ornament,footer{display:none}.body{display:block}
+ .hero,.body{padding-block:1rem}.lead,h1{max-width:100%}.entry,h2,h3{break-inside:avoid}
+}
+.object-list article{display:grid;grid-template-columns:clamp(7rem,13vw,10rem) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:center;padding-block:1.4rem;border-bottom:1px solid var(--hair);break-inside:avoid}
+.object-list img{display:block;max-width:100%;width:100%;height:auto;max-height:12rem;object-fit:contain}
+.object-list article p{font-size:.95rem;color:var(--muted)}
+.object-list p+p{margin-top:.45em}
+.object-list a{font-size:.92rem}
+.object-list h3{font-size:1.52rem}
+.object-list .folio{font-size:.68rem;padding-bottom:.42rem}
+#babylon{scroll-margin-top:1rem}
+@media(max-width:460px){.object-list article{grid-template-columns:1fr}.object-list article img{height:10rem;object-position:left center}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<div class="bar">
+<a class="back" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 4 2 12l8 8M2 12h20"/></svg><span id="home">Back to the lecture</span></a>
+<nav class="langs" aria-label="Introduction language">
+<a lang="en" href="?lang=en" aria-current="page" aria-label="English">EN</a><a lang="tr" href="?lang=tr" aria-label="Türkçe">TR</a><a lang="es" href="?lang=es" aria-label="Español">ES</a><a lang="de" href="?lang=de" aria-label="Deutsch">DE</a><a lang="fr" href="?lang=fr" aria-label="Français">FR</a>
+</nav>
+</div>
+<div class="hero">
+<div class="ornament"><svg aria-hidden="true" class="seal" viewBox="0 0 64 64" fill="none" stroke="#eec880" stroke-linejoin="round" stroke-width="1.45" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(0 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(45 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(90 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(135 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(180 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(225 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(270 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><g transform="rotate(315 32 32)"><path d="M32 2 38 16 32 24 26 16Z M32 2 43.31 20.69 32 24 20.69 20.69Z"/></g><path d="M32 25L34 30L39 32L34 34L32 39L30 34L25 32L30 30Z" fill="#eec880"/></svg>
+</div>
+<div class="eyebrow">Spirit Program · V5 <span aria-hidden="true">·</span> <span id="series">Islamic Civilizations</span></div>
+<h1 id="intro">Sources &amp; credits</h1>
+<p class="lead" id="lead">The ten films imagine how historical figures might introduce their work. Each speaks in the first person through a synthetic voice. The catalogue below brings together the readings, historical sources, music and production credits.</p>
+<p class="by">Dr. Ali Çetinkaya &nbsp;·&nbsp; <span lang="tr">Selçuk Üniversitesi, Konya</span></p>
+</div>
+</header>
+<div class="body" lang="en">
+<nav class="index" aria-label="Catalogue">
+<strong>In this catalogue</strong>
+<a href="#readings"><span>01</span>Readings</a>
+<a href="#films"><span>02</span>Ten biographies</a>
+<a href="#music"><span>03</span>Music</a>
+<a href="#sound"><span>04</span>Sound design</a>
+<a href="#voices"><span>05</span>Voices</a>
+<a href="#collection"><span>06</span>Museum objects</a>
+<a href="#design"><span>07</span>Images &amp; type</a>
+</nav>
+<main>
+<section id="readings">
+<span class="folio">01</span>
+<h2>Readings &amp; translations</h2>
+<p>The slides, captions and film scripts were prepared in English, Turkish, Spanish, German and French. Each reading presents the full Arabic text of the selected passage alongside translations of its meaning prepared for this lecture. Select the reference above the Arabic to consult the source.</p>
+<h3>Qur’anic passages</h3>
+<ul class="refs"><li><a href="https://quran.com/96/1-5">Al-ʿAlaq 96:1–5</a></li><li><a href="https://quran.com/2/31">Al-Baqarah 2:31</a></li><li><a href="https://quran.com/6/74-79">Al-Anʿām 6:74–79</a></li><li><a href="https://quran.com/5/32">Al-Māʾidah 5:32</a></li></ul>
+<p>For the reading about Abraham, see <a href="https://kuran.diyanet.gov.tr/tefsir/En%27%C3%A2m-suresi/865/76-79-ayet-tefsiri">Diyanet’s commentary on Al-Anʿām 6:76–79</a> in Turkish. The <a href="#babylon">Babylonian symbols</a> shown alongside this reading provide historical context.</p>
+<h3>Hadith and transmission</h3>
+<p>The report on honest trading appears in <a href="https://sunnah.com/tirmidhi:1209">Jāmiʿ al-Tirmidhī 1209</a>. Al-Tirmidhī describes it as <i>ḥasan</i> (good). The Darussalam edition grades it <i>ḍaʿīf</i> (weak).</p>
+<p>Other readings concern <a href="https://dorar.net/h/BLdTPHsZ">seeking knowledge (Ṣaḥīḥ al-Jāmiʿ 3913)</a>, <a href="https://sunnah.com/muslim:2253">accepting a fragrant gift (Ṣaḥīḥ Muslim 2253)</a> and <a href="https://sunnah.com/muslim:2204">the search for a remedy (Ṣaḥīḥ Muslim 2204)</a>.</p>
+<p>The report about seeking knowledge as far away as China has a weak chain of transmission. See <a href="https://dorar.net/h/6cglwsud/osoul">al-Bayhaqī, <i>Shuʿab al-īmān</i> 1543 and the assessment of its transmission</a>.</p>
+</section>
+<section id="films">
+<span class="folio">02</span>
+<h2>Ten short biographies</h2>
+<p>Each film is a first-person dramatisation. The words were written for this lecture. The sources below document the people, their work and the traditions associated with them.</p>
+<p>Four films were rebuilt for this edition. Follow a dot on al-Tusi’s rolling circle, trace a beam through Ibn al-Haytham’s pinhole, watch the ball drop inside al-Jazari’s elephant clock and tap along with Ziryab. The other six biographies retain the films and soundtracks from the fourth edition.</p>
+<article class="entry"><header><h3>Al-Khwarizmi</h3><span>Completing the square</span></header><ul><li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/">University of St Andrews · Al-Khwarizmi</a></li><li><a href="https://mathshistory.st-andrews.ac.uk/Extras/Al-Khwarizmi_quadratics/">MacTutor · Al-Khwarizmi and quadratic equations</a></li></ul></article>
+<article class="entry"><header><h3>Fibonacci</h3><span>Arithmetic at the port of Bugia</span></header><ul><li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/">University of St Andrews · Leonardo Pisano Fibonacci</a></li><li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/quotations/">MacTutor · Fibonacci in his own words</a></li></ul></article>
+<article class="entry"><header><h3>Nasir al-Din al-Tusi</h3><span>Two circles and a straight line</span></header><ul><li><a href="https://mathshistory.st-andrews.ac.uk/BEA/al_tusi_nasir_bea.pdf">F. Jamil Ragep · Biographical Encyclopedia of Astronomers</a></li><li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/">University of St Andrews · Nasir al-Din al-Tusi</a></li><li><a href="https://mathshistory.st-andrews.ac.uk/DSB/Al-Tusi_Nasir.pdf#page=3">Dictionary of Scientific Biography · Al-Tusi</a></li></ul></article>
+<article class="entry"><header><h3>Ibn al-Haytham</h3><span>Three lamps in a dark room</span></header><ul><li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/">University of St Andrews · Ibn al-Haytham</a></li><li><a href="https://people.wku.edu/scott.bonham/Studying%20the%20Foundations%20of%20Optics%20with%20the%20Master%20preprint.pdf#page=3">Western Kentucky University · Studying the Foundations of Optics with the Master</a></li><li><a href="https://www.unesco.org/en/articles/ibn-al-haythams-scientific-method">UNESCO · Ibn al-Haytham’s scientific method</a></li></ul></article>
+<article class="entry"><header><h3>Al-Jazari</h3><span>The elephant clock</span></header><ul><li><a href="https://resources.metmuseum.org/resources/metpublications/pdf/Masterpieces_from_the_Department_of_Islamic_Art_in_The_Metropolitan_Museum_of_Art.pdf#page=160">The Metropolitan Museum of Art · The Elephant Clock, catalogue entry 92</a></li><li><a href="https://www.bibalex.org/SCIplanet/en/article/Details.aspx?id=17945">Bibliotheca Alexandrina · The Elephant Clock</a></li></ul></article>
+<article class="entry"><header><h3>Ibn Sina</h3><span>The five books of the Canon</span></header><ul><li><a href="https://www.iranicaonline.org/articles/avicenna-ii/">Encyclopaedia Iranica · Avicenna, Biography</a></li><li><a href="https://www.iranicaonline.org/articles/avicenna-x/">Encyclopaedia Iranica · Avicenna, Medicine and Biology</a></li><li><a href="https://www.iranicaonline.org/articles/avicenna-xiii/">Encyclopaedia Iranica · Avicenna and medical studies in the West</a></li></ul></article>
+<article class="entry"><header><h3>Al-Razi</h3><span>Comparing bedside observations</span></header><ul><li><a href="https://www.nlm.nih.gov/hmd/arabic/bioR.html">National Library of Medicine · Al-Razi</a></li><li><a href="https://www.iranicaonline.org/articles/hawi-medical-book/">Encyclopaedia Iranica · Al-Hawi</a></li></ul></article>
+<article class="entry"><header><h3>Al-Zahrawi</h3><span>Drawing surgical instruments</span></header><ul><li><a href="https://islamansiklopedisi.org.tr/zehravi">TDV İslâm Ansiklopedisi · Zehrâvî</a></li><li><a href="https://bibliophilly.library.upenn.edu/viewer.php?id=LJS+435">University of Pennsylvania · Manuscript LJS 435</a></li><li><a href="https://islamansiklopedisi.org.tr/cerrahiyye-i-ilhaniyye">TDV İslâm Ansiklopedisi · Cerrâhiyye-i İlhâniyye</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6077085/">Annals of Saudi Medicine · Abu Al Qasim Al Zahrawi</a></li></ul></article>
+<article class="entry"><header><h3>Ibn Rushd</h3><span>Reading Aristotle together</span></header><ul><li><a href="https://iep.utm.edu/ibn-rushd-averroes/">Internet Encyclopedia of Philosophy · Ibn Rushd</a></li><li><a href="https://plato.stanford.edu/entries/medieval-literary/">Stanford Encyclopedia of Philosophy · Literary Forms of Medieval Philosophy</a></li></ul></article>
+<article class="entry"><header><h3>Ziryab</h3><span>Rhythm, melody and ornament</span></header><ul><li><a href="https://islamansiklopedisi.org.tr/ziryab">TDV İslâm Ansiklopedisi · Ziryâb</a></li><li><a href="https://doi.org/10.4324/9780429281655-7">Dwight Reynolds · The Musical Heritage of Al-Andalus, chapter 7</a></li></ul></article>
+
+</section>
+<section id="music">
+<span class="folio">03</span>
+<h2>One melody, three instruments</h2>
+<p>The darbuka introduces the rhythm. The oud, grand piano and pipe organ then play the same fourteen notes in 6/8. Listen for the change in tone as each note begins and fades. The ornamented oud adds rapid turns, repeated strokes and grace notes.</p>
+<p>The octave study sounds A2 and A3 separately, then together. The free-time study develops the same melody in the style of an oud <i>taksim</i>. These pieces were composed and programmed for the lecture using individually recorded notes. The musicians credited below played the source samples. Ziryab’s lesson uses a modern melody and rhythmic pattern.</p>
+<h3>Oud recordings</h3>
+<p>Hamza Zeytinoğlu played the oud for <a href="https://freesound.org/people/xserra/sounds/115399/">“oud.wav”</a>, recorded by Xavier Serra (xserra) in Istanbul on 20 February 2011 and released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Individual notes were isolated, filtered, retuned and sequenced for the oud melody, octave, ornamented variation, free-time study and Edirne courtyard music. The arrangements vary the pluck, pitch inflection, dynamics, sympathetic resonance and room reflections. This credit also covers the excerpts heard in the films.</p>
+<p>Additional string resonance and bass notes come from hammondman’s <a href="https://freesound.org/people/hammondman/sounds/172683/">“a2.wav”</a> and <a href="https://freesound.org/people/hammondman/sounds/172684/">“c3.wav”</a> on Freesound, both under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</p>
+<h3>Keys, pipes and percussion</h3>
+<p>The <a href="https://github.com/sgossner/VCSL">Versilian Community Sample Library</a> by Versilian Studios LLC supplied recordings of a Steinway B grand piano, two pipe organ registrations and a darbuka under <a href="https://github.com/sgossner/VCSL/blob/master/LICENSE">CC0 1.0</a>. The arrangements combine selected pitches and drum strokes with simulated room reflections.</p>
+<h3>A courtyard in Edirne</h3>
+<p>The eighteen-second study pairs an original oud melody with the sound of running water. It imagines the courtyard described in the lesson. This modern interpretation makes no claim to reproduce a historical hospital performance or demonstrate a therapeutic effect.</p>
+<h3>Instrument histories</h3>
+<ul class="refs"><li><a href="https://www.metmuseum.org/essays/the-lute">The Met · The lute</a></li><li><a href="https://www.metmuseum.org/art/collection/search/501788">The Met · Cristofori’s piano</a></li><li><a href="https://organhistoricalsociety.org/OrganHistory/history/hist001.htm">Organ Historical Society · Origins of the organ</a></li></ul>
+</section>
+<section id="sound">
+<span class="folio">04</span>
+<h2>Sound design</h2>
+<p>The soundscapes recreate the imagined acoustics of historical settings. Modern field recordings were edited, layered and combined with synthesised sounds. Each linked Freesound recording in this section carries a <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> dedication.</p>
+<article class="entry"><header><h3>Courtyard &amp; coffeehouse</h3><p>The Edirne study and the imagined coffeehouse use different edits of the same fountain recording. The coffeehouse combines short fragments of crowd noise with simulated cups, spoon taps, stirring, droplets and room reflections.</p></header><ul><li><a href="https://freesound.org/people/nickmaysoundmusic/sounds/460559/">Garden fountain in Bury St Edmunds</a> <span>by nickmaysoundmusic</span></li><li><a href="https://freesound.org/people/bolkmar/sounds/424790/">Crowded street at a medieval market</a> <span>by bolkmar</span></li></ul></article>
+<article class="entry"><header><h3>Market &amp; writing desk</h3><p>Layered market sounds from a historical reenactment mingle with pen strokes, an inkwell and turning pages. The quieter desk scene brings those same writing sounds to the foreground.</p></header><ul><li><a href="https://freesound.org/people/bolkmar/sounds/424790/">Market crowd</a> <span>by bolkmar</span></li><li><a href="https://freesound.org/people/hanasmusic/sounds/841413/">Fountain pen</a> <span>by hanasmusic</span></li><li><a href="https://freesound.org/people/aktivfilm/sounds/518477/">Pen and inkwell</a> <span>by aktivfilm</span></li><li><a href="https://freesound.org/people/Vrymaa/sounds/753202/">Writing on parchment</a> <span>by Vrymaa</span></li><li><a href="https://freesound.org/people/OwlStorm/sounds/320149/">Sketchbook pages</a> <span>by OwlStorm</span></li></ul></article>
+<article class="entry"><header><h3>Fountain &amp; birdsong</h3><p>A garden fountain in Bury St Edmunds supplies the water. A separate blackbird recording appears both in the courtyard and as a solo call.</p></header><ul><li><a href="https://freesound.org/people/nickmaysoundmusic/sounds/460559/">Courtyard fountain</a> <span>by nickmaysoundmusic</span></li><li><a href="https://freesound.org/people/richwise/sounds/811988/">Blackbird</a> <span>by richwise</span></li></ul></article>
+<article class="entry"><header><h3>Night air</h3><p>Two cricket recordings overlap with filtered wind.</p></header><ul><li><a href="https://freesound.org/people/OwlStorm/sounds/320145/">Rural night</a> <span>by OwlStorm</span></li><li><a href="https://freesound.org/people/Speziax/sounds/645329/">Summer crickets</a> <span>by Speziax</span></li></ul></article>
+<article class="entry"><header><h3>Harbour</h3><p>Creaks from below deck on the sailing vessel <i>Lovis</i> meet waves recorded at the shore.</p></header><ul><li><a href="https://freesound.org/people/kyles/sounds/450248/">Below deck on the Lovis</a> <span>by kyles</span></li><li><a href="https://freesound.org/people/Alex_hears_things/sounds/352356/">Waves on the shore</a> <span>by Alex_hears_things</span></li></ul></article>
+<article class="entry"><header><h3>Gong, ball &amp; gears</h3><p>A slowed bowl strike supplies the gong. Clock winding sounds and simulated clicks suggest the moving gears. The bouncing metal ball is entirely synthesised.</p></header><ul><li><a href="https://freesound.org/people/celldroid/sounds/692748/">Vibrating gong</a> <span>by celldroid</span></li><li><a href="https://freesound.org/people/BMacZero/sounds/96147/">Clock winding</a> <span>by BMacZero</span></li><li><a href="https://freesound.org/people/Kinoton/sounds/353108/">Stopwatch winding</a> <span>by Kinoton</span></li></ul></article>
+<article class="entry"><header><h3>Fire</h3><p>A match, a low crackle and a few synthesised pops suggest cotton catching fire.</p></header><ul><li><a href="https://freesound.org/people/DiArchangeli/sounds/462111/">Match ignition</a> <span>by DiArchangeli</span></li><li><a href="https://freesound.org/people/ExplosiveTamale/sounds/448361/">Small fire</a> <span>by ExplosiveTamale</span></li></ul></article>
+
+</section>
+<section id="voices">
+<span class="folio">05</span>
+<h2>The voices behind the films</h2>
+<p>All five language tracks use synthetic narration. Pronunciation, pacing and levels were adjusted for each film. The names below identify the voice models and source datasets.</p>
+<ul class="voices">
+<li><strong>English</strong><span><a href="https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md">Kokoro</a> uses Michael, Puck, Fenrir, Eric and Onyx. The choice of voice and the proportions of each blend vary by film.</span></li>
+<li><strong>Turkish</strong><span><a href="https://huggingface.co/rhasspy/piper-voices/blob/main/tr/tr_TR/dfki/medium/MODEL_CARD">Piper tr_TR-dfki-medium</a> uses the <a href="https://github.com/marytts/dfki-ot-data/">DFKI Turkish speech dataset</a>. The dataset and the Turkish narration in this edition are available under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</span></li>
+<li><strong>Spanish</strong><span>Kokoro uses Alex and Santa in proportions chosen for each biography. Ziryab’s new lesson uses Alex alone.</span></li>
+<li><strong>German</strong><span>Piper de_DE-thorsten-medium uses <a href="https://github.com/thorstenMueller/Thorsten-Voice">Thorsten Voice</a>, a German speech dataset released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</span></li>
+<li><strong>French</strong><span>The six returning films use a Kokoro blend of 39% Siwis and 61% Alex. The four new films vary the proportions of Siwis and Alex. The voices of al-Tusi, Ibn al-Haytham and al-Jazari also include Santa. The Siwis voice draws on the <a href="https://datashare.ed.ac.uk/handle/10283/2353">SIWIS French Speech Synthesis Database</a> by Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner and Alexandros Lazaridis, University of Edinburgh, 2017, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span></li>
+</ul>
+</section>
+<section id="collection">
+<span class="folio">06</span>
+<h2>Museum objects</h2>
+<h3>The Metropolitan Museum of Art, New York</h3>
+<p>The Met makes these four public-domain photographs available through its Open Access programme under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Select a photograph to see the image used in the lecture, or follow the museum record for the full catalogue entry.</p>
+<div class="object-list">
+<article><a href="art/blue-quran.jpg"><img loading="lazy" width="3901" height="2972" src="art/blue-quran.jpg" alt="A leaf of the Blue Qur’an in gold script on dyed parchment."></a>
+<div><span class="folio">Slide 03</span><h3>Folio from the Blue Qur’an</h3><p>Gold and silver on indigo-dyed parchment, second half of the ninth to mid-tenth century. The leaf illustrates manuscript design. The reading of Al-ʿAlaq that follows comes from a different passage.</p><p>Purchase, Lila Acheson Wallace Gift, 2004</p><p><a href="https://www.metmuseum.org/art/collection/search/454662">The Met · 2004.88</a> &nbsp;·&nbsp; <a href="https://images.metmuseum.org/CRDImages/is/original/DP167100.jpg">Original photograph</a></p></div></article>
+<article><a href="art/al-sufi.jpg"><img loading="lazy" width="2726" height="4000" src="art/al-sufi.jpg" alt="Two mirrored views of a constellation, in a late 15th-century copy of al-Sufi’s Book of the Fixed Stars."></a>
+<div><span class="folio">Slide 18</span><h3>Book of the Images of the Fixed Stars</h3><p>Two mirrored views of a constellation in a late fifteenth-century copy of ʿAbd al-Rahman al-Sufi’s work. Ink and gold on paper, with a leather binding.</p><p>Rogers Fund, 1913</p><p><a href="https://www.metmuseum.org/art/collection/search/446297">The Met · 13.160.10</a> &nbsp;·&nbsp; <a href="https://images.metmuseum.org/CRDImages/is/original/DP232478.jpg">Original photograph</a></p></div></article>
+<article><a href="art/astrolabe.jpg"><img loading="lazy" width="2898" height="3870" src="art/astrolabe.jpg" alt="A 17th-century planispheric astrolabe by Muhammad Zaman al-Munajjim al-Asturlabi."></a>
+<div><span class="folio">Slide 19</span><h3>Planispheric astrolabe</h3><p>Muhammad Zaman al-Munajjim al-Asturlabi, dated 1065 AH (1654–55 CE). Cast, hammered, pierced and engraved brass and steel.</p><p>Harris Brisbane Dick Fund, 1963</p><p><a href="https://www.metmuseum.org/art/collection/search/451699">The Met · 63.166a–j</a> &nbsp;·&nbsp; <a href="https://images.metmuseum.org/CRDImages/is/original/DP170383.jpg">Original photograph</a></p></div></article>
+<article><a href="art/elephant.jpg"><img loading="lazy" width="2522" height="3596" src="art/elephant.jpg" alt="Al-Jazari’s elephant clock, illustrated on a folio dated 1315."></a>
+<div><span class="folio">Slide 25</span><h3>The Elephant Clock</h3><p>Farrukh ibn ʿAbd al-Latif. Folio from a copy of al-Jazari’s <i>Book of the Knowledge of Ingenious Mechanical Devices</i>, dated 715 AH (1315 CE). Ink, opaque watercolour and gold on paper.</p><p>Bequest of Cora Timken Burnett, 1956</p><p><a href="https://www.metmuseum.org/art/collection/search/451402">The Met · 57.51.23</a> &nbsp;·&nbsp; <a href="https://images.metmuseum.org/CRDImages/is/original/DP234075.jpg">Original photograph</a></p></div></article>
+</div>
+<h3 id="babylon">The star, the crescent and the sun disk</h3>
+<p>The framed illustration in “Abraham Looks at the Sky” comes from slide 8 of <a href="https://alicetinkaya76.github.io/islamic-civilizations/">Dr. Ali Çetinkaya’s first presentation</a>. In the fifth edition, it opens slide 5. The related Babylonian stone is <a href="https://collections.louvre.fr/en/ark%3A/53355/cl010174453">Musée du Louvre, SB 23</a>. The standing king is Meli-Shipak. No prophet is depicted in this sequence.</p>
+<p>Compare the symbols on <a href="https://collections.louvre.fr/ark%3A/53355/cl010174452">Louvre SB 22</a>. In Babylonian iconography the star represented Ishtar, the crescent Sîn and the sun disk Shamash. The accompanying sky scenes are artists’ reconstructions. The Qur’anic passage does not name these deities, and this lecture leaves the star in <a href="https://quran.com/6/76">Al-Anʿām 6:76</a> unidentified.</p>
+</section>
+<section id="design">
+<span class="folio">07</span>
+<h2>Images &amp; typography</h2>
+<p>This edition builds on <a href="https://github.com/alicetinkaya76/islamic-civilizations">Dr. Ali Çetinkaya’s original lecture</a> and its <a href="https://github.com/alicetinkaya76/islamic-civilizations-v3">third edition</a>. It includes historical illustrations from the first presentation and photographs of the museum objects catalogued above.</p>
+<p>The illustrative portraits, settings and film stills generated with AI are artists’ reconstructions. The moving instruments, projected rays and mechanical cutaways are simplified teaching models. Their colours, materials and scale help viewers follow the demonstrations.</p>
+<p>The four typefaces are distributed under the SIL Open Font License 1.1. Each link opens the corresponding copyright and licence notice.</p>
+<ul class="refs"><li><a href="fonts/cormorant-garamond.txt">Cormorant Garamond</a></li><li><a href="fonts/eb-garamond.txt">EB Garamond</a></li><li><a href="fonts/dm-sans.txt">DM Sans</a></li><li><a href="fonts/amiri.txt">Amiri</a></li></ul>
+</section>
+</main>
+</div>
+<footer lang="en"><span>Islamic Civilizations &nbsp;·&nbsp; Spirit Program</span><a href="#top">Back to top ↑</a></footer>
+</div>
+<script>
+const copy={
+ tr:['Derse dön','İslam Medeniyetleri','Kaynaklar ve katkılar','On kısa filmde tarihî şahsiyetler kendi çalışmalarını birinci ağızdan anlatıyor. Canlandırmalarda ders için yazılan metinler ve yapay sesler kullanıldı. Aşağıdaki İngilizce katalogda okumaların, filmlerin, müziklerin ve görsellerin kaynaklarını bulabilirsiniz.'],
+ es:['Volver a la presentación','Civilizaciones islámicas','Fuentes y créditos','Los diez cortometrajes imaginan cómo presentarían su obra los protagonistas de la historia. Cada uno habla en primera persona con una voz sintética. El catálogo en inglés reúne las lecturas, las fuentes históricas y los créditos de la música y la producción.'],
+ de:['Zurück zum Vortrag','Islamische Zivilisationen','Quellen und Mitwirkende','Zehn Kurzfilme zeigen, wie historische Persönlichkeiten ihre Arbeit selbst vorstellen könnten. Sie erzählen in der Ichform mit synthetischen Stimmen. Der englische Katalog führt die Lesetexte, historischen Quellen und Beiträge zu Musik und Produktion auf.'],
+ fr:['Retour à la présentation','Les civilisations islamiques','Sources et crédits','Les dix courts métrages imaginent comment des figures historiques présenteraient leur travail. Chacune s’exprime à la première personne avec une voix de synthèse. Le catalogue en anglais réunit les lectures, les sources historiques et les crédits de la musique et de la production.']
+};
+const lang=new URLSearchParams(location.search).get('lang');
+if(Object.prototype.hasOwnProperty.call(copy,lang)){
+ document.documentElement.lang=lang;
+ ['home','series','intro','lead'].forEach((id,i)=>document.getElementById(id).textContent=copy[lang][i]);
+ document.title=copy[lang][2]+' · '+copy[lang][1];
+ document.querySelectorAll('.langs a').forEach(a=>{
+  if(a.lang===lang)a.setAttribute('aria-current','page');
+  else a.removeAttribute('aria-current');
+ });
+}
+const sections=Array.from(document.querySelectorAll('main section'));
+const links=Array.from(document.querySelectorAll('.index a'));
+function mark(){
+ const isBottom=scrollY+innerHeight>=document.documentElement.scrollHeight-2;
+ const active=isBottom?sections.length-1:Math.max(0,sections.filter(el=>el.getBoundingClientRect().top<innerHeight*.35).length-1);
+ links.forEach((a,i)=>{if(i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+mark();
+addEventListener('scroll',mark,{passive:true});
+addEventListener('resize',mark);
+</script>
+</body>
+</html>

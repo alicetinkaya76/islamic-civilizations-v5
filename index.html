@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Islamic Civilizations · Spirit Program · V5</title>
+<link rel="preload" as="image" href="art/dawn.webp">
+<link rel="icon" href="rosette.svg">
+<link rel="stylesheet" href="fonts.css?v=5.0">
+<link rel="stylesheet" href="stage.css?v=5.0">
+<link rel="stylesheet" href="public.css?v=5.0">
+</head>
+<body>
+<header>
+  <button id="index" data-label="contents" data-icon="book"></button>
+  <button id="library" data-label="films" data-icon="film"></button>
+  <a href="credits.html" target="_blank" rel="noopener" id="credit">ⓘ</a>
+  <span class="spacer"></span>
+  <button id="languages" data-icon="globe" aria-haspopup="dialog"></button>
+  <button id="expand" data-icon="expand"></button>
+</header>
+<main>
+  <div id="stage" aria-live="polite"></div>
+</main>
+<div id="mobileCaption" hidden></div>
+<footer>
+  <div id="track"><i></i></div>
+  <div id="navigation">
+    <div class="group"><button id="prevSlide" data-icon="skipback"></button><button id="jump"></button><button id="nextSlide" data-icon="skip"></button></div>
+    <div id="explore"><button id="route"></button><button id="sample" class="accent" hidden></button>
+    <button id="watch" class="accent" data-icon="play" data-label="watch" hidden></button>
+    <a id="atlas" style="color:var(--gold)" href="https://islamicatlas.org/" target="_blank" rel="noopener" hidden>Atlas ↗</a>
+    </div><div class="group"><button id="prev" data-icon="prev"></button><span id="step"></span><button id="next" class="accent" data-icon="next"></button></div>
+  </div>
+  <div id="media" hidden>
+    <button id="toggle" data-icon="play"></button>
+    <input type="range" id="seek" min="0" value="0" step="0.05">
+    <span id="time"></span>
+    <select id="voice"><option value="en">English</option><option value="es">Español</option><option value="tr">Türkçe</option></select>
+    <select id="rate"><option value=".75">0.75×</option><option selected value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+    <button id="references" data-label="sources" data-icon="book"></button>
+    <button id="back" data-label="back" data-icon="close"></button>
+  </div>
+</footer>
+<dialog id="menu" aria-labelledby="heading">
+  <div class="dialogHead"><h1 id="heading"></h1><button id="dismiss" data-icon="close"></button></div>
+  <div id="panel"></div>
+</dialog>
+<script src="slides.js?v=5.0"></script>
+<script src="films.js?v=5.0"></script>
+<script src="models.js?v=5.0"></script>
+<script src="stage.js?v=5.0"></script>
+<script src="public.js?v=5.0"></script>
+</body>
+</html>
