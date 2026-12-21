@@ -205,3 +205,83 @@
 })();
 
 // V5 lookup
+
+
+// Google Analytics for the public V5 lecture only.
+(() => {
+ const root='/islamic-civilizations-v5/';
+ if(location.origin!=='https://alicetinkaya76.github.io' ||
+    ![root,root+'index.html'].includes(location.pathname)) return;
+ const id='G-4H1YTSJ3PP', key='ic5-analytics-consent', disabled='ga-disable-'+id;
+ const copy={
+  tr:['İstatistik tercihleri','Ziyaretleri ölçmek için Google Analytics çerezlerine izin verir misiniz?','Reddet','İzin ver'],
+  en:['Analytics settings','Allow Google Analytics cookies to measure visits?','Decline','Allow'],
+  es:['Preferencias de estadísticas','¿Permites las cookies de Google Analytics para medir las visitas?','Rechazar','Permitir'],
+  de:['Statistikeinstellungen','Google-Analytics-Cookies zur Messung der Besuche zulassen?','Ablehnen','Zulassen'],
+  fr:['Préférences de mesure','Autoriser les cookies Google Analytics pour mesurer les visites ?','Refuser','Autoriser']
+ };
+ let active=false,choice=null;
+ try{choice=localStorage.getItem(key)}catch{}
+ function start(){
+  if(active)return;
+  active=true;
+  window[disabled]=false;
+  window.dataLayer=window.dataLayer||[];
+  const gtag=window.gtag=function(){window.dataLayer.push(arguments)};
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+  gtag('js',new Date());
+  gtag('config',id,{
+   allow_google_signals:false,allow_ad_personalization_signals:false,
+   cookie_domain:'none',cookie_prefix:'icv5',cookie_path:root,
+   page_location:location.origin+root
+  });
+  const script=document.createElement('script');
+  script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+id;
+  document.head.append(script);
+ }
+ function stop(){
+  window[disabled]=true;
+  if(!active)return;
+  window.gtag('consent','update',{analytics_storage:'denied'});
+  for(const cookie of document.cookie.split(';')){
+   const name=cookie.trim().split('=')[0];
+   if(name.startsWith('icv5_'))document.cookie=name+'=; Max-Age=0; Path='+root+'; Secure; SameSite=Lax';
+  }
+ }
+ const toggle=document.createElement('button'),strip=document.createElement('aside');
+ toggle.id='analyticsSettings';
+ toggle.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4v16h16M9 15v-4m5 4V5m5 10V9"/></svg>';
+ toggle.setAttribute('aria-controls','analyticsChoice');
+ strip.id='analyticsChoice';
+ strip.innerHTML='<span></span><div><button type="button"></button><button type="button"></button></div>';
+ const [no,yes]=strip.querySelectorAll('button');
+ const header=document.querySelector('header');
+ document.getElementById('credit').after(toggle);header.after(strip);
+ function localize(){
+  const [title,question,decline,allow]=copy[document.documentElement.lang]||copy.en;
+  toggle.title=title;toggle.setAttribute('aria-label',title);strip.setAttribute('aria-label',title);
+  strip.firstChild.textContent=question;no.textContent=decline;yes.textContent=allow;
+ }
+ localize();
+ new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ function show(open){
+  strip.hidden=!open;toggle.setAttribute('aria-expanded',String(open));
+  no.setAttribute('aria-pressed',String(choice==='no'));yes.setAttribute('aria-pressed',String(choice==='yes'));
+ }
+ function apply(value){
+  choice=value;show(false);
+  if(value==='yes'){
+   if(active && window[disabled]){window[disabled]=false;window.gtag('consent','update',{analytics_storage:'granted'});}
+   else start();
+  }else stop();
+ }
+ function choose(value){
+  try{localStorage.setItem(key,value)}catch{}
+  apply(value);toggle.focus({preventScroll:true});
+ }
+ no.onclick=()=>choose('no');yes.onclick=()=>choose('yes');
+ toggle.onclick=()=>show(strip.hidden);
+ window.addEventListener('storage',e=>{if(e.key===key||e.key===null)apply(e.newValue)});
+ if(choice==='yes'||choice==='no')apply(choice);
+ else{window[disabled]=true;show(true)}
+})();
